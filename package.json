@@ -1,0 +1,26 @@
+{
+  "name": "notion-mcp-local",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local MCP server for Notion using the browser session token (token_v2). Read-only unless NOTION_ALLOW_WRITE=1",
+  "type": "module",
+  "bin": {
+    "notion-mcp-local": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.31.0",
+    "notion-client": "^8.0.8",
+    "notion-utils": "^8.0.8",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.0",
+    "notion-types": "^8.0.8",
+    "typescript": "^7.0.2"
+  }
+}
